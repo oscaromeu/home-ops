@@ -90,7 +90,7 @@ spec:
       enabled: false
     victoria-metrics-operator:
       image:
-        tag: v0.75.2@sha256:237fac68b608c7ed7bc4c47ad25ebcb1cbe973c9a789661d2b6cfaa83093f87a
+        tag: v0.76.0@sha256:c0655485e33b4bcac00839f4842778fa807a9344d33729684a14f26e5a1e2755
         repository: victoriametrics/operator
       crds:
         cleanup:
