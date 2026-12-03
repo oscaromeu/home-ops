@@ -1,0 +1,17 @@
+---
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+# flux builds with LoadRestrictionsNone, so the catalog reference resolves
+resources:
+  - ./ks.yaml
+  - ../../../apps/flux-system/flux-instance
+patches:
+  - patch: |-
+      apiVersion: fluxcd.controlplane.io/v1
+      kind: FluxInstance
+      metadata:
+        name: flux
+        namespace: flux-system
+      spec:
+        sync:
+          path: kubernetes/clusters/test/entrypoint

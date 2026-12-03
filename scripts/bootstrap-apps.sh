@@ -151,21 +151,31 @@ function sync_helm_releases() {
 function apply_flux_instance() {
     log debug "Applying FluxInstance"
 
-    local -r manifest="${ROOT_DIR}/kubernetes/clusters/${CLUSTER}/entrypoint/fluxinstance.yaml"
+    local -r entrypoint="${ROOT_DIR}/kubernetes/clusters/${CLUSTER}/entrypoint"
+    local manifest
 
-    if [[ ! -f "${manifest}" ]]; then
-        log fatal "File does not exist" "file" "${manifest}"
+    if [[ -f "${entrypoint}/kustomization.yaml" ]]; then
+        # LoadRestrictionsNone matches how Flux builds; the entrypoint references the app catalog
+        manifest=$(kustomize build --load-restrictor=LoadRestrictionsNone "${entrypoint}" \
+            | yq 'select(.kind == "FluxInstance")') \
+            || log fatal "Failed to render FluxInstance" "dir" "${entrypoint}"
+    elif [[ -f "${entrypoint}/fluxinstance.yaml" ]]; then
+        manifest=$(<"${entrypoint}/fluxinstance.yaml")
     fi
 
-    if kubectl --context "${KUBE_CONTEXT}" diff --filename "${manifest}" &>/dev/null; then
+    if [[ -z "${manifest:-}" ]]; then
+        log fatal "No FluxInstance found" "dir" "${entrypoint}"
+    fi
+
+    if kubectl --context "${KUBE_CONTEXT}" diff --filename - <<<"${manifest}" &>/dev/null; then
         log info "FluxInstance is up-to-date"
         return
     fi
 
     # Same field manager Flux uses, so kustomize-controller can take it over
     if ! kubectl --context "${KUBE_CONTEXT}" apply --server-side --force-conflicts \
-        --field-manager=kustomize-controller --filename "${manifest}" &>/dev/null; then
-        log fatal "Failed to apply FluxInstance" "file" "${manifest}"
+        --field-manager=kustomize-controller --filename - <<<"${manifest}" &>/dev/null; then
+        log fatal "Failed to apply FluxInstance" "dir" "${entrypoint}"
     fi
 
     log info "FluxInstance applied successfully"
