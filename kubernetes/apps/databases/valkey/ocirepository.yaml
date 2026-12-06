@@ -9,6 +9,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 1.0.0
-    digest: sha256:22dcc76637fdfb67c9cfbc9fd01776a84db59831eee0f7c2447a314a7adbc555
+    tag: 1.1.0
+    digest: sha256:a811ec262da70e233ddfd0fe458569eeb03f31cf9dae7c93c495c15a36cb205f
   url: oci://ghcr.io/valkey-io/valkey-helm/valkey
