@@ -10,6 +10,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 0.58.3
-    digest: sha256:0bbd4067157c075a09a743a928adc8f21be3793405d810a2d2aa65214c47f51f
+    tag: 0.59.0
+    digest: sha256:c38db11b242b2c04501724b663066778ebce714e507070c231d53e01ab610e76
   url: oci://ghcr.io/fluent/helm-charts/fluent-bit
