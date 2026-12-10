@@ -10,6 +10,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 9.0.0
-    digest: sha256:c7c5096b686d5ef5e5a5afc72b66d603db710168653350acfcb91c5e50e2d115
+    tag: 9.2.0
+    digest: sha256:53c710a305ceed4efca45973bb9982ca5108099eedb3f5913feebf05195003bf
   url: oci://ghcr.io/prometheus-community/charts/kube-state-metrics
