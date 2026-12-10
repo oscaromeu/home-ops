@@ -1,0 +1,29 @@
+---
+apiVersion: kaniop.rs/v1beta1
+kind: KanidmOAuth2Client
+metadata:
+  name: radar
+spec:
+  kanidmRef:
+    name: kanidm
+    namespace: security
+  displayname: Radar
+  origin: https://radar.${SECRET_DOMAIN}/
+  redirectUrl:
+    - https://radar.${SECRET_DOMAIN}/auth/callback
+  scopeMap:
+    - group: admins@idm.${SECRET_DOMAIN}
+      scopes:
+        - openid
+        - profile
+        - email
+        - groups
+  claimMap:
+    - name: radar_groups
+      valuesMap:
+        - group: admins@idm.${SECRET_DOMAIN}
+          values:
+            - radar-admins
+      joinStrategy: array
+  strictRedirectUrl: true
+  disableConsentPrompt: true

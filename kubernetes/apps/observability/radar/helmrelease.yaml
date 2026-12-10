@@ -1,0 +1,60 @@
+---
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: radar
+spec:
+  chartRef:
+    kind: OCIRepository
+    name: radar
+  values:
+    replicaCount: 1
+    auth:
+      mode: oidc
+      existingSecret: radar-auth
+      existingSecretKey: auth-secret
+      cookieTTL: 12h
+      oidc:
+        issuerURL: https://idm.${SECRET_DOMAIN}/oauth2/openid/radar
+        clientID: radar
+        existingSecret: radar-kanidm-oauth2-credentials
+        clientSecretKey: CLIENT_SECRET
+        redirectURL: https://radar.${SECRET_DOMAIN}/auth/callback
+        usernameClaim: preferred_username
+        groupsClaim: radar_groups
+        enablePKCE: true
+    rbac:
+      create: true
+      podExec: true
+      portForward: true
+      viewNodeRuntime: true
+      additionalCrdGroups:
+        - clickhouse.com
+        - generators.external-secrets.io
+        - k6.io
+        - kaniop.rs
+        - operator.victoriametrics.com
+        - postgres-operator.crunchydata.com
+    mcp:
+      enabled: true
+    timeline:
+      storage: memory
+      retention: 168h
+    traffic:
+      prometheusUrl: http://vmsingle-victoria-metrics.observability.svc.cluster.local:8428
+    httpRoute:
+      enabled: true
+      hostnames: ["radar.${SECRET_DOMAIN}"]
+      parentRefs:
+        - name: envoy-internal
+          namespace: network
+          sectionName: https
+      # SSE streams: no request timeout
+      defaultTimeout: 0s
+    resources:
+      requests:
+        cpu: 100m
+        memory: 256Mi
+      limits:
+        cpu: ~
+        memory: 1Gi
