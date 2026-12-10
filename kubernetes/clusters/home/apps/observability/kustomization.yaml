@@ -11,6 +11,7 @@ resources:
   - ./krr/ks.yaml
   - ./otel-collectors/ks.yaml
   - ./otel-operator/ks.yaml
+  - ./radar/ks.yaml
   - ./victoria-alerts/ks.yaml
   - ./victoria-logs/ks.yaml
   - ./victoria-metrics/ks.yaml

@@ -1,0 +1,16 @@
+---
+# yaml-language-server: $schema=https://kubernetes-schemas.pages.dev/source.toolkit.fluxcd.io/ocirepository_v1.json
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: OCIRepository
+metadata:
+  name: radar
+spec:
+  interval: 15m
+  layerSelector:
+    mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
+    operation: copy
+  ref:
+    # renovate: chart=ghcr.io/skyhook-io/charts/radar
+    tag: 1.23.1
+    digest: sha256:0f78c9ed4adcfbaf49d76bd85c060faffe2d1f15e9677148347d48a0e0f3ece2
+  url: oci://${CHART_REGISTRY:=ghcr.io}/skyhook-io/charts/radar
