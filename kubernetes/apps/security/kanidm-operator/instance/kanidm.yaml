@@ -16,7 +16,7 @@ spec:
           memory: 128Mi
         limits:
           memory: 512Mi
-  image: kanidm/server:1.12.0@sha256:71b6ff5a9c9c32b632894d8acef5a2afc77941b35a0aa95dcee959fe688d5ce9
+  image: kanidm/server:1.12.3@sha256:584c9b301e1c24cf7e62b808b19d13904f11e4a55887b68368e157824fa39b6c
   logLevel: info
   oauth2ClientNamespaceSelector: {}
   storage:
