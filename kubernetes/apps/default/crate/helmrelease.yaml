@@ -3,11 +3,11 @@
 apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
 metadata:
-  name: discogs-tui
+  name: crate
 spec:
   chartRef:
     kind: OCIRepository
-    name: discogs-tui
+    name: crate
   values:
     defaultPodOptions:
       securityContext:
@@ -20,22 +20,20 @@ spec:
           type: RuntimeDefault
 
     controllers:
-      discogs-tui:
+      crate:
         annotations:
           reloader.stakater.com/auto: "true"
         containers:
           app:
             image:
-              repository: docker.io/oscaromeu/discogs-tui
-              tag: 0.1.0-rc.2@sha256:f1ff592e07698fb752fdb3174b687aabfc2a7bd955231d659980e756b4532495
-            args: ["-db", "/data/discogs.db"]
+              repository: zot.${SECRET_DOMAIN}/rebost/crate
+              tag: 3f5a8a017f97de901099138208079a7f1d7bdbfd@sha256:a3c4ac62098397c597ee673eb13b648159356ca0101d9c7592be6f0daf93778a
+            args: ["-db", "/data/crate.db"]
+            envFrom:
+              - secretRef:
+                  name: crate-secrets
             env:
-              DISCOGS_TOKEN:
-                valueFrom:
-                  secretKeyRef:
-                    name: discogs-tui-secrets
-                    key: DISCOGS_TOKEN
-              OTEL_SERVICE_NAME: discogs-tui
+              OTEL_SERVICE_NAME: crate
               OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-agent-collector.observability.svc.cluster.local:4317
               OTEL_EXPORTER_OTLP_INSECURE: "true"
             probes:
@@ -67,7 +65,7 @@ spec:
             port: *port
     route:
       app:
-        hostnames: ["discogs.${SECRET_DOMAIN}"]
+        hostnames: ["crate.${SECRET_DOMAIN}"]
         parentRefs:
           - name: envoy-internal
             namespace: network
@@ -78,6 +76,6 @@ spec:
                 port: *port
     persistence:
       data:
-        existingClaim: discogs-tui
+        existingClaim: crate
         globalMounts:
           - path: /data
