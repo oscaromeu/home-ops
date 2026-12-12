@@ -2,7 +2,7 @@
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: discogs-tui
+  name: crate
 spec:
   accessModes: ["ReadWriteOnce"]
   resources:
