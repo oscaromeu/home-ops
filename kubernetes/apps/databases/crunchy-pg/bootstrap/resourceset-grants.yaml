@@ -36,7 +36,7 @@ spec:
             restartPolicy: Never
             containers:
               - name: grant
-                image: postgres:18-alpine@sha256:9ba53c7d41ea093baf5c1ba635ba5434c4f979880527d49bb7d9237d3193085b
+                image: postgres:18-alpine@sha256:160c9d77c84f677c94b26bd4756374f9e5a482a2d225b727776e4d8ad864bf58
                 env:
                   - name: PGHOST
                     valueFrom:
