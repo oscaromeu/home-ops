@@ -27,7 +27,7 @@ spec:
           app:
             image:
               repository: zot.${SECRET_DOMAIN}/rebost/crate
-              tag: 3f5a8a017f97de901099138208079a7f1d7bdbfd@sha256:a3c4ac62098397c597ee673eb13b648159356ca0101d9c7592be6f0daf93778a
+              tag: 77e987db3828d7ef803e15910a98a77809fdb8f3@sha256:bcd746f7996814de437e10064958d276a2564ca89170beb8dddf1bea68a37e78
             args: ["-db", "/data/crate.db"]
             envFrom:
               - secretRef:
