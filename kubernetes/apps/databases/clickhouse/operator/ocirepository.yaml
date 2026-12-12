@@ -9,6 +9,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 0.0.8
-    digest: sha256:61d97bb43a16859f485af1099251fc591b527a4c01013e6de355be11a80fbc9c
+    tag: 0.0.9
+    digest: sha256:9afa8090fd7d247de891fe21f6b49475df111b41495b9568b587ec21ef29dcc9
   url: oci://ghcr.io/clickhouse/clickhouse-operator-helm
