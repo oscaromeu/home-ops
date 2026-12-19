@@ -17,7 +17,7 @@ spec:
       restartPolicy: OnFailure
       containers:
         - name: schema
-          image: docker.io/clickhouse/clickhouse-server:26.10@sha256:27ee5c679cf6c69784ac3f8cac4a6b51fa876f61add555668501f6d1d5955ace
+          image: docker.io/clickhouse/clickhouse-server:26.10@sha256:4dbccb87244cb4b2b7572b9e2f43b169462ae19737a96d6cf5a6d117b07b3a52
           command:
             - clickhouse-client
             - --host=clickhouse-clickhouse-headless.databases.svc.cluster.local
