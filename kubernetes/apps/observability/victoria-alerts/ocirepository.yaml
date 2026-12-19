@@ -10,6 +10,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 0.54.0
-    digest: sha256:f33147f8ddc432d1be10d86d3fb154da90356f6984e97c4e2be172502df75e1c
+    tag: 0.55.0
+    digest: sha256:57aa9393c86d48f1f943922319bbbedb3875f444ce5b82d17935871be1499962
   url: oci://ghcr.io/victoriametrics/helm-charts/victoria-metrics-alert
