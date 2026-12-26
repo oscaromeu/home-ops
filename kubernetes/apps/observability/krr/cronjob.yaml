@@ -52,7 +52,7 @@ spec:
                 capabilities: { drop: ["ALL"] }
           containers:
             - name: ingest
-              image: docker.io/clickhouse/clickhouse-server:26.10@sha256:27ee5c679cf6c69784ac3f8cac4a6b51fa876f61add555668501f6d1d5955ace
+              image: docker.io/clickhouse/clickhouse-server:26.10@sha256:882e2bd14ce1e0b46651aac1499f3dba9fdcb27c213f9f96381605b817c859a3
               command: ["/bin/bash", "-c"]
               args:
                 - |
