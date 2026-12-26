@@ -35,4 +35,4 @@ spec:
     acmesolver:
       image:
         repository: quay.io/jetstack/cert-manager-acmesolver
-        tag: v1.21.3@sha256:c8c1225bb2fe8ab37a330b77f0d8c2ee6a41210fcb54fc07ca606ab9a022b8b7
+        tag: v1.22.0@sha256:e2ee200a9dbff9adc03965c64177513412deae42f7a5b838f75567b58c5b9cbb
