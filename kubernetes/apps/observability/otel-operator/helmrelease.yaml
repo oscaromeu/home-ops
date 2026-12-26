@@ -14,7 +14,7 @@ spec:
       collectorImage:
         repository: ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib
       image:
-        tag: v0.164.0@sha256:022ba8f870e27004836de0a8477683e2b66e91adc6b22c30c01a10173e20e155
+        tag: v0.165.0@sha256:9e842bba0132797da1b75d1baafd00ac14a1047155ce0d4fab02ab4ed8db59f6
         repository: ghcr.io/open-telemetry/opentelemetry-operator/opentelemetry-operator
     admissionWebhooks:
       certManager:
