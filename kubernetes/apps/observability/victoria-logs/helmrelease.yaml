@@ -49,7 +49,7 @@ spec:
         enabled: true
         interval: 15s
       image:
-        tag: v1.55.0@sha256:7bec543b83cbff641e4b568c6f28d8e9cd779e4eab3add9f8806c32af23ea1e1
+        tag: v1.57.0@sha256:371f181146fcf9c3797f9f0a5dbbde2acf202def80529c455b8e889875ab6e3a
         repository: victoriametrics/victoria-logs
     dashboards:
       enabled: true
