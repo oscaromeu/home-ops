@@ -11,6 +11,6 @@ spec:
     operation: copy
   ref:
     # renovate: chart=ghcr.io/bjw-s-labs/helm/app-template
-    tag: 5.3.0
-    digest: sha256:0e13b145656490310ada364d8eb708e5f4f6384c7deb60d3f5f0fa56950ff63a
+    tag: 5.4.0
+    digest: sha256:40269a78a91c82d942218a170e0f45060623566284e265e03562506287a884c1
   url: oci://${CHART_REGISTRY:=ghcr.io}/bjw-s-labs/helm/app-template
