@@ -29,5 +29,5 @@ spec:
                 type: PathPrefix
                 value: /
     image:
-      tag: 6.17.0@sha256:fa2f27c1a8561097e5144bfc0853eba6054d743b68b03de4cad4675616ddefb0
+      tag: 7.1.0@sha256:74e709ee61beea900601e7ac55e3c5fc3e864ba11b853c4264aa4cbb6087429e
       repository: ghcr.io/stefanprodan/podinfo
