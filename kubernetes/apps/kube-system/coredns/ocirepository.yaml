@@ -10,5 +10,5 @@ spec:
     operation: copy
   url: oci://ghcr.io/coredns/charts/coredns
   ref:
-    tag: 1.50.5
-    digest: sha256:53d32062b46d0043cb34f31c2bdd7936bf2e1d60e88b2e58754d413e5f7fb834
+    tag: 1.50.10
+    digest: sha256:be0da9d849d787e7e2f7760b9d3f547d71f011e2722051551bb7c7fe62d58a52
