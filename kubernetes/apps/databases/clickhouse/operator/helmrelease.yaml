@@ -17,7 +17,7 @@ spec:
         limits:
           memory: 128Mi
       image:
-        tag: v0.0.8@sha256:80ff894a42fbc34fc40016776a5ba340b126b2ff408011a0af375d18c0dc8e44
+        tag: v0.0.10@sha256:93c3ea76cf3d08d14871cbc4512a2b12addfdf654e1f04c1fcefdd113703b100
         repository: ghcr.io/clickhouse/clickhouse-operator
     crd:
       enable: true
