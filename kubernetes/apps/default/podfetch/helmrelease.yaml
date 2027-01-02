@@ -15,7 +15,7 @@ spec:
           app:
             image:
               repository: ghcr.io/samtv12345/podfetch
-              tag: v5.3.2@sha256:a4b9964758b897609e2510f5815cc7ba8d5a66bd3ae7a421cc6c9e37a378a130
+              tag: v6.2.0@sha256:7a90ce9c17d4cbd8aacabd82a5e6b35c3fbc413fd5d893d67a73c988ee91e155
             env:
               TZ: "${TZ}"
               PORT: &port 8000
