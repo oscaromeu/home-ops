@@ -11,6 +11,6 @@ spec:
     operation: copy
   ref:
     # renovate: chart=ghcr.io/skyhook-io/charts/radar
-    tag: 1.23.1
-    digest: sha256:0f78c9ed4adcfbaf49d76bd85c060faffe2d1f15e9677148347d48a0e0f3ece2
+    tag: 1.25.1
+    digest: sha256:07997eb63d449ca6fdbfda6908b20c559343a60b4664c0c2b714668029244dad
   url: oci://${CHART_REGISTRY:=ghcr.io}/skyhook-io/charts/radar
