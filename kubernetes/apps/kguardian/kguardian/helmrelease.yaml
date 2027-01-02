@@ -56,7 +56,7 @@ spec:
       enabled: false
     evaluator:
       image:
-        tag: v0.5.2@sha256:6bc7bd40c281722958a340d508c6eb7c17a601c6dcbfb4dc65f1722ede886e3a
+        tag: v0.6.1@sha256:f5ccf8a9e85573741fe9d4e1a213ece37c8d28fb9750e2cd1d8c12372ee9f9eb
         repository: ghcr.io/kguardian-dev/kguardian/evaluator
     frontend:
       image:
