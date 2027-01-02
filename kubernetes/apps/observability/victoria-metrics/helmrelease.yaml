@@ -95,7 +95,7 @@ spec:
       crds:
         cleanup:
           image:
-            tag: v1.37.3@sha256:82f06779a0dcd86225ffdb96c005418b9716093a39907a5ecf686d7a22e6b788
+            tag: v1.38.0@sha256:7e9c684fa950b451d3e0a1a70f58ed5896873280819abdf83987bddbac65e9c5
             repository: registry.k8s.io/kubectl
     syncJob:
       image:
