@@ -11,5 +11,5 @@ spec:
   interval: 30m
   values:
     image:
-      tag: 0.26.0@sha256:1abc04e66bda0a4b69b48c0d43cf9ed6e171a49ecfd9c1eefa67eef0339e0e3b
+      tag: 0.27.2@sha256:6edffbf0b9a93a5fcbe72ca52cedcdca7e6dbf9913ff7a86ae80b5165c0eccb3
       repository: ghcr.io/pando85/kaniop
