@@ -41,4 +41,4 @@ spec:
           - name: loadbalance
     image:
       tag: 1.12.1@sha256:bc5d29e1e9fb464d03593f077f5180e281c5b387df3bf78934b2f7d62912d4e8
-      repository: codeberg.org/k8s-gateway/k8s_gateway
+      repository: codefloe.com/k8s-gateway/k8s_gateway
