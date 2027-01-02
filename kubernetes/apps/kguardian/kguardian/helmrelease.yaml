@@ -22,7 +22,7 @@ spec:
         limits:
           memory: 256Mi
       image:
-        tag: v1.17.2@sha256:fd46983aa7854868d53efd73ff974f2b139f5174cd885ad44df08071f34a5b76
+        tag: v1.18.1@sha256:45e29cbb301fb1d220dced15fd672520a98e9524c83ffdc1f3bcd20b94bd9b87
         repository: ghcr.io/kguardian-dev/kguardian/controller
       initContainer:
         image:
