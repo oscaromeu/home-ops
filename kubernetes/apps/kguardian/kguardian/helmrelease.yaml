@@ -60,5 +60,5 @@ spec:
         repository: ghcr.io/kguardian-dev/kguardian/evaluator
     frontend:
       image:
-        tag: v1.21.1@sha256:9b1b93399627485b62939bc06b351b4177f1e6d4d02ea25f0699f50b6fd210ef
+        tag: v1.22.1@sha256:57bb8826d22ff362f1a0ddce193a8f3400ec91efce01a2f4d502d4899a9e0a6c
         repository: ghcr.io/kguardian-dev/kguardian/frontend
