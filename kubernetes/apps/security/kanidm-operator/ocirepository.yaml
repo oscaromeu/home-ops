@@ -10,6 +10,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 0.26.0
-    digest: sha256:22f88210960e9c4f9f6ebba19a6786e2c76a53202eec91be39f68c2a82688b63
+    tag: 0.27.2
+    digest: sha256:2e80dccd843fe37bab3609568cb50d9d04bb9275520fcf84f054082407e55476
   url: oci://ghcr.io/pando85/helm-charts/kaniop
