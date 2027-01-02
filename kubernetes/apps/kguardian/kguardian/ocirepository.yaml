@@ -10,6 +10,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 1.29.2
-    digest: sha256:3ef0cc312d4dc809d343e05156ec15ffad66e70d769bba2d9f59beb1d6c6e97e
+    tag: 1.30.1
+    digest: sha256:dd57b2e3f26f097e1b264174a8e1a9b6032a2ef5eba60c2ca3eded2cc66d4f27
   url: oci://ghcr.io/kguardian-dev/charts/kguardian
