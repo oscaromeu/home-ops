@@ -36,7 +36,7 @@ spec:
         limits:
           memory: 512Mi
       image:
-        tag: v1.20.1@sha256:abc3d2a6c9de26909f42eae5b2de7c2ecb3e7795d76867eb0c0d030779b400a3
+        tag: v1.21.1@sha256:64b2f46069d464e8d494873d743beadcfd9246cb436ff3919f6e280856eb20a8
         repository: ghcr.io/kguardian-dev/kguardian/broker
       initContainer:
         image:
